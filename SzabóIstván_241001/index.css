@@ -1,0 +1,11 @@
+body {
+    background-color: #ffe4b5;
+    color: #000080;
+}
+.keret {
+    border: 1px solid black;
+    margin-left: auto;margin-right: auto; display: block;
+}
+h1 {
+    text-align: center;
+}

@@ -1,0 +1,133 @@
+table {
+    border-spacing: 10px;
+}
+td {
+    max-height: 240px;
+    max-width: 360px;
+    height: 240px;
+    width: 360px;
+    padding: 0px;
+    background-position: center center;
+    background-size: cover;
+    background-clip: border-box;
+}
+#befoglalo {
+    width: 1200px;
+    padding: auto;
+    margin: auto;
+}
+body {
+    background-image: url(bg.jpg);
+    background-size: cover;
+    background-repeat:no-repeat;
+}
+@keyframes Atmenett {
+    0% {background-position: 50%, 50%}
+    33% {background-position: 0%, 50%}
+    66% {background-position: 100%, 50%}
+    100% {background-position: 50%, 50%}
+}
+#atmenet {
+    background: linear-gradient(-45deg, red, orange, green, blue);
+    background-size: 400% 400%;
+    background-clip: content-box;
+    animation: Atmenett 10s ease infinite;
+}
+#harmadik {
+    background: radial-gradient(circle at 40px 40px,blue, aquamarine,blue, aquamarine,blue, aquamarine,blue, aquamarine,blue, aquamarine,blue, aquamarine, blue, aquamarine,blue, aquamarine,blue, aquamarine,blue, aquamarine);
+    background-clip: content-box;
+}
+#afonya {
+    background-image: url(afonya.jpg);
+    color: rgba(240, 248, 255, 0);
+    background-blend-mode:exclusion;
+    transition: all 3s;
+    height: 240px;
+}
+
+#afonya:hover{
+    height: 240px;
+    color: rgba(255, 255, 255, 1);
+    background-color: gray;
+    background-blend-mode:exclusion;
+    transition: all 3s;
+}
+#narancs {
+    background-image: url(narancs.jpg);
+    height: 240px;
+}
+#asd {
+    width: 360px;
+    height: inherit;
+    background-clip:border-box;
+    background-size: cover;
+    transition: 4s;
+    animation-duration: 4s;
+    color: rgba(255, 255, 255, 0);
+}
+#asd:hover {
+    color:rgba(255, 255, 255,1);
+    height: 240px;
+    background-color: rgba(128, 128, 128, 0.651);
+    transition: 4s;
+    transform: rotateY(360deg);
+    animation-duration: 4s;
+}
+#gran {
+    width: 360px;
+    height: 240px;
+    height: inherit;
+    background-clip: content-box;
+    background-size: cover;
+    transition: 4s;
+    animation-duration: 4s;
+    color: rgba(255, 255, 255, 0);
+    overflow:auto;
+    transform: scale(2, 2);
+}
+
+#granat {
+    background-image: url(granat.jpg);
+    background-clip: border-box;
+    overflow:hidden;
+    max-width: 360px;
+    max-height: 240px;
+}
+#gran:hover {
+    color:rgba(255, 255, 255,1);
+    background-color: rgba(128, 128, 128, 0.651);
+    position: relative;
+    transition: 4s;
+    transform: scale(1, 1);
+    display: block;
+    animation-duration: 4s;
+    clear: both;
+}
+#masodik {
+    background-color: green;
+    background-clip: content-box;
+}
+#haromszog {
+    border-color: red transparent transparent transparent;
+    border-style: solid;
+    border-width: 120px 180px 0px 180px;
+    padding-bottom: 120px;
+    height: 0px;
+    width: 0px
+}
+td {
+    height: 240px;
+}
+#negyzet {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+}
+
+@keyframes negyz {
+  0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
