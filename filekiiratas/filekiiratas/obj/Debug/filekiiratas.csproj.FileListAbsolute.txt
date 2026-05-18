@@ -1,0 +1,7 @@
+H:\asztaliasdf\filekiiratas\filekiiratas\bin\Debug\filekiiratas.exe.config
+H:\asztaliasdf\filekiiratas\filekiiratas\bin\Debug\filekiiratas.exe
+H:\asztaliasdf\filekiiratas\filekiiratas\bin\Debug\filekiiratas.pdb
+H:\asztaliasdf\filekiiratas\filekiiratas\obj\Debug\filekiiratas.csproj.AssemblyReference.cache
+H:\asztaliasdf\filekiiratas\filekiiratas\obj\Debug\filekiiratas.csproj.CoreCompileInputs.cache
+H:\asztaliasdf\filekiiratas\filekiiratas\obj\Debug\filekiiratas.exe
+H:\asztaliasdf\filekiiratas\filekiiratas\obj\Debug\filekiiratas.pdb

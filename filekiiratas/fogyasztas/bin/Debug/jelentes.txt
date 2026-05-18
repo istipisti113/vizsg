@@ -1,0 +1,15 @@
+1   Citroën C3 1.4 e-HDi                              3,39 4,01 
+2   Citroën DS3 1.6 e-HDi                             3,79 4,7  
+3   Mini Cooper D háromajtós                          3,5  4,5  
+4   Dacia Sandero 1.5 dCi                             3,8  4,5  
+5   Fiat Panda 1.3 Multijet                           3,9  4,6  
+6   Renault Clio 1.5 dCi                              3,59 4,7  nagyon eltér
+7   Mini Cooper D ötajtós                             3,59 4,81 nagyon eltér
+8   Ford Fiesta 1.6 TDCi Econetic 5 ajtós             3,3  4,8  nagyon eltér
+9   Toyota Yaris 1.5 VVT-i Hybrid                     3,59 4,88 nagyon eltér
+10  Audi 1.6 TDI 3 ajtós                              3,8  4,94 nagyon eltér
+11  Toyota Aygo 1.0 VVT-i                             4,09 4,95 
+12  Skoda Fabia 1.4 TDI                               3,39 4,88 nagyon eltér
+13  Audi A1 1.6 TDI                                   3,79 4,93 nagyon eltér
+14  Volkswagen Polo 1.4 TDI                           3,39 5,01 nagyon eltér
+15  Toyota Aygo 1.0 VVT-i                             4,29 5,22 

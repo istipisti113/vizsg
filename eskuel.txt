@@ -1,0 +1,21 @@
+2
+SELECT DISTINCT kozterulet from ingatlan INNER JOIN hirdetes on ingatlan.id = hirdetes.ingatlanid WHERE hirdetes.allapot <> "eladva" ORDER by kozterulet ASC
+3
+SELECT ingatlan.hazszam, hirdetes.ar from hirdetes inner join ingatlan on ingatlan.id = hirdetes.ingatlanid WHERE ingatlan.kozterulet = "Agyagos utca"
+4
+SELECT SUM(hirdetes.ar)*0.85 from hirdetes INNER JOIN ingatlan on ingatlan.id = hirdetes.ingatlanid WHERE "2020.12.31" < hirdetes.datum < "2022.01.01" and hirdetes.allapot = "eladva"
+5
+SELECT MAX(hirdetes.ar) / MIN(hirdetes.ar) from hirdetes
+6
+SELECT ingatlan.kozterulet, ingatlan.hazszam, hirdetes.datum from ingatlan inner JOIN hirdetes on hirdetes.ingatlanid = ingatlan.id WHERE hirdetes.allapot = "meghirdetve" ORDER BY hirdetes.datum asc LIMIT 1
+7
+SELECT ingatlan.kozterulet, ingatlan.hazszam, hirdetes.ar from ingatlan inner join hirdetes on ingatlan.id = hirdetes.ingatlanid WHERE ingatlan.id in (SELECT elso.ingatlanid from hirdetes as elso, hirdetes as masodik WHERE
+elso.ingatlanid = masodik.ingatlanid and elso.allapot = "meghirdetve" and masodik.allapot = "eladva" and elso.ar = masodik.ar);
+8
+SELECT ingatlan.kozterulet, ingatlan.hazszam from ingatlan
+WHERE id not in ( SELECT helyiseg.ingatlanid from helyiseg WHERE funkcio = "WC") and id not in (SELECT helyiseg.ingatlanid from helyiseg WHERE funkcio = "konyha")
+
+
+SELECT ingatlan.kozterulet, ingatlan.hazszam, hirdetes.ar from ingatlan inner join hirdetes on ingatlan.id = hirdetes.ingatlanid WHERE ingatlan.id in (SELECT elso.ingatlanid from hirdetes as elso, hirdetes as masodik WHERE
+elso.ingatlanid = masodik.ingatlanid and elso.allapot = "meghirdetve" and masodik.allapot = "eladva" and elso.ar = masodik.ar)  
+ORDER BY `hirdetes`.`ar` DESC

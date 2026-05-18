@@ -1,0 +1,7 @@
+H:\asztaliasdf\filekiiratas\fogyasztas\bin\Debug\fogyasztas.exe.config
+H:\asztaliasdf\filekiiratas\fogyasztas\bin\Debug\fogyasztas.exe
+H:\asztaliasdf\filekiiratas\fogyasztas\bin\Debug\fogyasztas.pdb
+H:\asztaliasdf\filekiiratas\fogyasztas\obj\Debug\fogyasztas.csproj.AssemblyReference.cache
+H:\asztaliasdf\filekiiratas\fogyasztas\obj\Debug\fogyasztas.csproj.CoreCompileInputs.cache
+H:\asztaliasdf\filekiiratas\fogyasztas\obj\Debug\fogyasztas.exe
+H:\asztaliasdf\filekiiratas\fogyasztas\obj\Debug\fogyasztas.pdb

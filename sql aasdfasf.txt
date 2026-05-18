@@ -1,0 +1,14 @@
+SELECT uralkodo.nev, hivatal.mettol, hivatal.meddig from hivatal inner join uralkodo on hivatal.uralkodo_az = uralkodo.azon inner JOIN uralkodohaz on uralkodo.uhaz_az = uralkodohaz.azon where uralkodohaz.nev = "Árpád-ház" ORDER BY hivatal.mettol ASC; 
+SELECT uralkodohaz.nev, COUNT(*) as uralkodok from uralkodohaz inner join uralkodo on uralkodohaz.azon = uralkodo.uhaz_az GROUP by uralkodohaz.nev order by uralkodok desc; 
+
+% minegy mennyi
+_ egy karakter
+
+SELECT csapat.nev, sum(megoldas.pontszam) as "pontszamok" from csapat inner join megoldas on csapat.id = megoldas.csapatid GROUP by csapat.id order by pontszamok desc
+SELECT megoldas.feladatid from megoldas inner join csapat on megoldas.csapatid = csapat.id where csapat.nev = "#win"
+
+SELECT feladatsor.nevado, COUNT(*)
+from feladatsor inner join feladat on feladatsor.id = feladat.feladatsorid
+where feladat.id not in (SELECT megoldas.feladatid from megoldas inner join csapat on megoldas.csapatid = csapat.id where csapat.nev = "#win")
+GROUP by feladatsor.nevado
+SELECT uralkodo.nev, uralkodo.szul, uralkodo.hal from uralkodo where uralkodo.uhaz_az in (SELECT uralkodo.uhaz_az from uralkodo where uralkodo.nev = "III. Béla")

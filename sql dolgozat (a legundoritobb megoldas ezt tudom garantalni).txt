@@ -1,0 +1,6 @@
+INSERT into keszito values (564, "Denis Villeneuve", 1); 
+SELECT film.bemutato, film.magyar from film WHERE film.nyert = 1 and film.bemutato like "_____07___"; 
+select film.ev, COUNT(*) as szam from film GROUP by film.ev HAVING COUNT(*) < 5; 
+SELECT keszito.nev, COUNT(*) as szam from keszito inner join kapcsolat WHERE kapcsolat.keszitoid = keszito.id and keszito.id = (SELECT kapcsolat.keszitoid from film INNER join kapcsolat WHERE kapcsolat.filmid = film.id GROUP by kapcsolat.keszitoid ORDER by COUNT(*) DESC LIMIT 1) GROUP by kapcsolat.keszitoid; 
+///SELECT keszito.nev from keszito WHERE keszito.id in (SELECT kapcsolat.keszitoid from film inner join kapcsolat where film.id = kapcsolat.filmid and film.ev = (SELECT film.ev from film WHERE film.cim = "Joker"))
+SELECT keszito.nev from keszito WHERE keszito.id in (SELECT kapcsolat.keszitoid from film inner join kapcsolat where film.id = kapcsolat.filmid and film.ev = (SELECT film.ev from film WHERE film.cim = "Joker")) and keszito.id not in (SELECT keszito.nev from keszito WHERE keszito.id in (SELECT kapcsolat.keszitoid from kapcsolat inner join film WHERE film.id = kapcsolat.filmid and film.cim = "Joker")); 
